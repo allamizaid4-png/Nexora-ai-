@@ -28,7 +28,7 @@ jobs:
       - name: Extract NEXORA project
         run: |
           mkdir project
-          unzip -o NEXORA-AI-starter-1.zip -d project
+          unzip -o NEXORA-AI-starter.zip -d project
           cp -r project/NEXORA-AI/. .
 
       - name: Build APK
